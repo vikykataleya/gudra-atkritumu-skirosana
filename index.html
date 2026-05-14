@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="lv">
+<head>
+    <meta charset="UTF-8">
+    <title>Gudrā atkritumu šķirošanas sistēma</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h1>Gudrā atkritumu šķirošanas sistēma skolā</h1>
+    <p>Palīdz skolēniem pareizi šķirot atkritumus</p>
+</header>
+
+<main>
+    <section class="card">
+        <h2>Izvēlies atkrituma veidu</h2>
+
+        <select id="atkritums">
+            <option value="">-- Izvēlies --</option>
+            <option value="papirs">Papīrs</option>
+            <option value="plastmasa">Plastmasa</option>
+            <option value="stikls">Stikls</option>
+            <option value="bio">Bioloģiskie atkritumi</option>
+            <option value="sadzives">Sadzīves atkritumi</option>
+        </select>
+
+        <button onclick="parbauditAtkritumu()">Pārbaudīt</button>
+
+        <div id="rezultats"></div>
+    </section>
+
+    <section class="card">
+        <h2>Konteinera aizpildījums</h2>
+        <p id="statuss">Statuss: nav pārbaudīts</p>
+        <button onclick="parbauditKonteineru()">Pārbaudīt konteineru</button>
+    </section>
+
+    <section class="card">
+        <h2>Padomi šķirošanai</h2>
+        <ul>
+            <li>Papīru met zilajā konteinerā.</li>
+            <li>Plastmasu met dzeltenajā konteinerā.</li>
+            <li>Stiklu met zaļajā konteinerā.</li>
+            <li>Bioloģiskos atkritumus met brūnajā konteinerā.</li>
+        </ul>
+    </section>
+</main>
+
+<footer>
+    <p>Autors: Viktorija Cagina</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
